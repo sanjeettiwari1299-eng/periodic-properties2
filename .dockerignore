@@ -1,0 +1,10 @@
+node_modules
+.git
+.env
+.env.*
+storage
+dist
+.cache
+.arena
+playwright-report
+test-results
